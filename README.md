@@ -1,1 +1,1 @@
-# Memory-design-that-involves-cards
+Developed a simple card-flipping design where the backs are colored. All the cards are visible before you start. When you hover your mouse in the grey box the animation starts and all the cards will become hidden, and you have to guess which card matches with which
